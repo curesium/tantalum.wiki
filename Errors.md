@@ -5,7 +5,7 @@ Check your error code here!
 * `Infinity`: Not really a error, but the number is too big.
 
 # TANTALUM errors
-## Category 3
+## Category 1
 * `E1-1`: The amount of required lowercase letter is greater than the total length.
 * `E1-2`: The amount of required capitals is greater than the total length.
 * `E1-3`: The amount of required numbers is greater than the total length.
