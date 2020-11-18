@@ -12,7 +12,7 @@ Check your error code here!
 * `E1-4`: The sum of the required amounts is greater than the total length.
 
 ## Category 2
-* `E2-1`: The amount of required lowercase letter is greater than 2.
-* `E2-2`: The amount of required capitals is greater than 2.
-* `E2-3`: The amount of required numbers is greater than 2.
-* `E2-4`: The amount of required characters is greater than 2.
+* `E2-1`: The amount of required lowercase letter is greater than 3.
+* `E2-2`: The amount of required capitals is greater than 3.
+* `E2-3`: The amount of required numbers is greater than 3.
+* `E2-4`: The amount of required characters is greater than 3.
