@@ -11,7 +11,7 @@ There are 9 slots that you have to fill in to make it work:
  9. Characters, the number of different characters that are in the Characters category (standard is 10, no alt code or characters that require a space included)  
 
 
-If all fields are filled there should be an answer, if there is an error code please check the wiki to see what is wrong, if there is a number with decimals or if it doesn't work, please report it in the bug-report section.
+If all fields are filled there should be an answer, if there is an error code please check the wiki to see what is wrong, if there is a number with decimals or if it doesn't work, please report it in the issues section.
  
  
 
